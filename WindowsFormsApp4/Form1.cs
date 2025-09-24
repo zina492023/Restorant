@@ -33,5 +33,12 @@ namespace WindowsFormsApp4
             btn.Region = new Region(path);
         }
 
+        private void Menu_btn_Click(object sender, EventArgs e)
+        {
+            Form2 menu = new Form2();  
+            menu.Show();               // عرض الواجهة
+            this.Hide();               // إخفاء الواجهة الحالية
+
+        }
     }
 }
